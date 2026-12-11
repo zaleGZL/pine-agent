@@ -1,5 +1,5 @@
 {
-  "include": ["**/*.ts", "**/*.tsx", "worker-configuration.d.ts"],
+  "include": ["**/*.ts", "**/*.tsx", ".cloudflare/types"],
   "compilerOptions": {
     "strict": true,
     "esModuleInterop": true,
